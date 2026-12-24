@@ -1,9 +1,9 @@
 # Template file for 'python3-platformdirs'
 pkgname=python3-platformdirs
-version=4.4.0
-revision=2
+version=4.16.0
+revision=1
 build_style=python3-pep517
-hostmakedepends="hatchling hatch-vcs"
+hostmakedepends="python3-python-sbom hatchling hatch-vcs hatch-fancy-pypi-readme python3-python-sbom-backend"
 depends="python3"
 checkdepends="python3-appdirs python3-pytest python3-pytest-mock"
 short_desc="Library to determine platform-specific system directories"
@@ -12,7 +12,7 @@ license="MIT"
 homepage="https://platformdirs.rtfd.io/"
 changelog="https://github.com/tox-dev/platformdirs/releases"
 distfiles="${PYPI_SITE}/p/platformdirs/platformdirs-${version}.tar.gz"
-checksum=ca753cf4d81dc309bc67b0ea38fd15dc97bc30ce419a7f58d13eb3bf14c4febf
+checksum=95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef
 make_check_pre="env PYTHONPATH=src"
 
 post_install() {
