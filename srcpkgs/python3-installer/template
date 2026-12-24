@@ -1,6 +1,6 @@
 # Template file for 'python3-installer'
 pkgname=python3-installer
-version=1.0.1
+version=1.1.0
 revision=1
 build_style=python3-pep517
 hostmakedepends="python3-flit_core-bootstrap"
@@ -10,9 +10,9 @@ short_desc="Low-level library for installing from a Python wheel"
 maintainer="Andrew J. Hesford <ajh@sideband.org>"
 license="MIT"
 homepage="https://installer.readthedocs.io/"
-distfiles="https://github.com/pypa/installer/archive/${version}.tar.gz"
-checksum=391b8068eb6b5629496a71e33b948b10c31bea77a12d302034323406ee03ffd1
+distfiles="${PYPI_SITE}/i/installer/installer-${version}.tar.gz"
+checksum=5adc0c01ce62d809989e246987cd68944fe5df8af562d0358f65b2ab15cb5de7
 
 post_install() {
-	vlicense LICENSE
+    vlicense LICENSE
 }
