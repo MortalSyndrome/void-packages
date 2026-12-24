@@ -1,0 +1,19 @@
+# Template file for 'python3-python-sbom'
+pkgname=python3-python-sbom
+version=0.7.1
+revision=1
+build_style=python3-pep517
+hostmakedepends="hatchling hatch-vcs hatch-fancy-pypi-readme python3-installer python3-packageurl-python python3-zipremove"
+depends="python3-installer python3-packageurl-python python3-packaging python3-zipremove"
+short_desc="Generate SBOMs for Python distributions"
+maintainer="MortalSyndrome <qunbisuw@gmail.com>"
+license="MIT AND Apache-2.0"
+homepage="https://github.com/tox-dev/python-sbom"
+changelog="https://python-sbom.readthedocs.io/en/latest/changelog.html"
+distfiles="${PYPI_SITE}/p/python-sbom/python_sbom-${version}.tar.gz"
+checksum=8bd026d6f6b15d6c00d7ae8ff853aec50981496e1fb73a171c0f3ec7c29fda95
+
+post_install() {
+    vlicense LICENSE
+    vlicense src/python_sbom/_validate/schemas/LICENSE
+}
