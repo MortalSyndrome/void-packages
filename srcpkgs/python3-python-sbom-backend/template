@@ -1,0 +1,17 @@
+# Template file for 'python3-python-sbom-backend'
+pkgname=python3-python-sbom-backend
+version=0.1.2
+revision=1
+build_style=python3-pep517
+hostmakedepends="python3-flit_core"
+depends="python3"
+short_desc="Add software bills of materials to Python wheels"
+maintainer="MortalSyndrome <qunbisuw@gmail.com>"
+license="MIT"
+homepage="https://github.com/tox-dev/python-sbom"
+distfiles="${PYPI_SITE}/p/python-sbom-backend/python_sbom_backend-${version}.tar.gz"
+checksum=2c84213b403651550fe36053b90ef825346d20d69f93f56e835950b824bf13e4
+
+post_install() {
+    vlicense LICENSE
+}
