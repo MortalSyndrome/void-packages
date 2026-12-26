@@ -1,0 +1,16 @@
+# Template file for 'dirb'
+pkgname=dirb
+version=2.22
+revision=1
+build_style=gnu-configure
+short_desc="Web content scanner"
+maintainer="MortalSyndrome <MortalSyndrome@proton.me>"
+license="GPL-2.0-only"
+homepage="https://dirb.sourceforge.net/"
+distfiles="https://sourceforge.net/projects/dirb/files/dirb/2.22/dirb222.tar.gz/download>dirb222.tar.gz"
+checksum="f3748ade231ca211a01acbec31cc6a3b576f6c56c906d73329d7dbb79f60fc2c"
+post-extract() {
+	chmod -R u+rwX "${wrksrc}"
+	chmod +x "${wrksrc}"/configure
+}
+wrksrc="dirb222"
