@@ -16,6 +16,6 @@ depends="
  clamav
 "
 short_desc="Meta-package for essential security tools on Void Linux"
-maintainer="Your Name <you@example.com>"
+maintainer="MortalSyndrome <MortalSyndrome@proton.me>"
 license="Public Domain"
 homepage="https://voidlinux.org/"

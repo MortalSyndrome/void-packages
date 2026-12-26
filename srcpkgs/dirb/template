@@ -2,6 +2,7 @@
 pkgname=dirb
 version=2.22
 revision=1
+wrksrc="dirb222"
 build_style=gnu-configure
 short_desc="Web content scanner"
 maintainer="MortalSyndrome <MortalSyndrome@proton.me>"
@@ -13,4 +14,3 @@ post-extract() {
 	chmod -R u+rwX "${wrksrc}"
 	chmod +x "${wrksrc}"/configure
 }
-wrksrc="dirb222"
